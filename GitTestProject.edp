@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no" ?>
+<Application>
+
+  <_Project>
+    <ProjectName val="GitTestProject"/>
+    <VCProjectID val="0"/>
+    <VCActive val="N"/>
+    <WorkOffline val="N"/>
+    <VCUseGitPlugin val="N"/>
+    <SourceDirectory val="Source"/>
+    <ExportsDirectory val="Exports"/>
+    <GUID val="{A2448F16-CC7C-4F8F-964E-0DAD317E6A11}"/>
+    <Version min="13020.10"/>
+    <SourceVersion val="14120.00"/>
+  </_Project>
+
+</Application>

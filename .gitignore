@@ -1,0 +1,10 @@
+/Source/ProgramHeaders.xml
+/Source/DataSourcesIndex.xml
+*.log
+*.lock
+*.opt
+*.sln
+*.suo
+*.xpaproj
+*.xrfMagicIDs/branchIDs*.*
+MagicIDs/branchIDs*.*
